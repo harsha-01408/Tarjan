@@ -1,0 +1,34 @@
+You are given a 2 x n grid consisting of characters 'o' and 'x'.
+
+- 'o' represents an open cell
+- 'x' represents a blocked cell
+
+Two open cells belong to the same connected component if they share a side, meaning they are adjacent horizontally or vertically.
+
+It is guaranteed that the grid initially contains at most one connected component of open cells.
+
+For each open cell, imagine changing that cell from 'o' to 'x'.
+
+Return the number of open cells such that, after blocking that single cell, the remaining open cells are split into exactly 3 connected components.
+
+Example 1:
+Input:
+row1 = "oxoxo"
+row2 = "ooooo"
+Output: 1
+Explanation:
+If the middle cell in the second row is blocked, the open cells split into exactly 3 connected groups.
+
+Example 2:
+Input:
+row1 = "ooo"
+row2 = "ooo"
+Output: 0
+Explanation:
+Blocking any one open cell does not split the grid into exactly 3 connected components.
+
+Constraints:
+- 1 <= n <= 2 * 10^5
+- grid has exactly 2 rows
+- each cell is either 'o' or 'x'
+- initially, the number of connected components of open cells is at most 1
